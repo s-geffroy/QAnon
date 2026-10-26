@@ -147,8 +147,7 @@ Les secrets reels vont dans `/etc/app-secrets/qanon/` (root uniquement),
 jamais dans ce depot :
 
 ```bash
-printf '%s\n' "<la cle>" | sudo tee /etc/app-secrets/qanon/api_key
-sudo chmod 0444 /etc/app-secrets/qanon/api_key   # lisible dans le conteneur
+sudo appctl secret set api_key   # saisie masquee, pose en 0444
 ```
 
 et dans `compose.yaml` :
