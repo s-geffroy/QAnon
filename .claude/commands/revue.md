@@ -32,11 +32,11 @@ Si tu manques encore d'une information pour bien répartir le travail (un enviro
 
 ## 3. Constituer l'équipe de revue
 
-- Liste les sous-agents disponibles (nom, description, skills préchargés).
+- Liste les sous-agents disponibles (nom, description, skills préchargées).
 - **Chaque agent de l'équipe reçoit au moins une mission.**
   - D'abord, associe les agents aux domaines retenus : le plus adapté prend la tête de chaque domaine, un second peut y ajouter son angle.
   - Ensuite, un agent qui n'a encore rien reçoit une mission tirée de son métier et appliquée à CETTE application. Exemples : un agent SEO sur un outil interne vérifie qu'il n'est pas indexé par erreur ; un game designer sur un site regarde l'engagement et la progression. Si son métier n'a vraiment aucune prise ici, sa mission est de le montrer en une page, avec les preuves, et de dire ce qu'il faudrait pour qu'il serve. Il ne reste pas inactif.
-  - Utilise les skills : rappelle à chaque agent ceux qu'il précharge. Un skill installé que personne ne précharge est confié à l'agent dont le métier s'en rapproche le plus.
+  - Utilise les skills : rappelle à chaque agent celles qu'il précharge. Une skill installée que personne ne précharge est confiée à l'agent dont le métier s'en rapproche le plus.
 - Un domaine retenu sans agent adapté, tu le traites toi-même, plus brièvement, en le signalant.
 - Un domaine sans objet ici (pas de données personnelles, pas d'interface…), tu l'écartes en une phrase. Les agents qui y étaient destinés reçoivent une autre mission.
 - Montre-moi ce plan d'affectation : un tableau agent → mission(s) → skills, où aucun agent ne manque. Puis lance la revue sans attendre.
@@ -56,7 +56,7 @@ Domaines :
 
 - Lance les sous-agents en parallèle quand leurs domaines sont indépendants.
 - Donne à chacun le résumé de l'étape 1, mes réponses de l'étape 2, les fichiers à regarder et un périmètre précis.
-- Rappelle-lui d'utiliser ses skills quand ils s'appliquent.
+- Rappelle-lui d'utiliser ses skills quand elles s'appliquent.
 - Exige des constats vérifiables, pas des généralités : fichier et ligne, problème, impact, correction proposée, gravité (bloquant / important / mineur).
 
 ## 5. Consolider
@@ -70,7 +70,7 @@ Domaines :
 1. Objectif et périmètre retenus (mes réponses), résumé en 10 lignes, état général.
 2. Top 10 des actions, par ordre de priorité (gain / effort).
 3. Constats par domaine, avec l'agent qui les a remontés.
-   Puis, pour chaque agent : sa mission, ses principaux constats (ou « rien à signaler », justifié), et les skills qu'il a utilisés.
+   Puis, pour chaque agent : sa mission, ses principaux constats (ou « rien à signaler », justifié), et les skills qu'il a utilisées.
 4. Depuis la revue précédente (s'il y en a une) : ce qui est corrigé, ce qui reste.
 5. Domaines écartés ou traités sans agent, et pourquoi.
 6. Ce qui n'a pas pu être vérifié, et pourquoi.
