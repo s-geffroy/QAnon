@@ -6,6 +6,8 @@ services:
     build:
       context: ./src
     restart: unless-stopped
+    # tini en PID 1 : il recupere tout processus orphelin (worker.py ne le fait pas).
+    init: true
     networks:
       - internal
     environment:

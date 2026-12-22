@@ -90,8 +90,12 @@ def run(ctx):
         Site(ctx.state, ctx.conn).write_paper_pdf(make_env(), out, version)
         env = {**os.environ, "GIT_TOKEN": token, "GIT_TERMINAL_PROMPT": "0"}
 
+        # Pas de maintenance automatique : apres 'commit', git lance sinon 'maintenance run --auto
+        # --detach' dans sa propre session ; l'orphelin echoit au PID 1 (le worker), qui ne le
+        # recupere pas -> un zombie par publication. Inutile de toute facon sur un depot jetable.
         def git(*args):
-            return subprocess.run(["git", "-c", f"credential.helper={HELPER}", *args], cwd=out, env=env,
+            return subprocess.run(["git", "-c", f"credential.helper={HELPER}", "-c", "maintenance.auto=false",
+                                   "-c", "gc.auto=0", *args], cwd=out, env=env,
                                   check=True, capture_output=True, text=True, timeout=300)
         try:
             git("init", "-q", "-b", "gh-pages")
